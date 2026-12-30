@@ -1,0 +1,17 @@
+{
+    "name": "frostklang",
+    "bg": "#101F30",
+    "fg": "#EAF2F7",
+    "info_bg": "#0A1522",
+    "separator": "#56728C",
+    "entry_bg": "#192E43",
+    "disabled_fg": "#91A8BC",
+    "error_bg": "#753E4B",
+    "button_bg": "#27445D",
+    "button_hover": "#355D7B",
+    "text_relief": "flat",
+    "accent": "#8DD9F5",
+    "tree_selected": "#326480",
+    "tree_selected_fg": "#F3FAFF",
+    "tree_row_alt": "#1D354B"
+}
